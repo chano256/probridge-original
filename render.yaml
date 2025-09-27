@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: laravel-app
+    env: docker
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: APP_KEY
+        value: base64:+j/Ty1mhRrMVw9x8XU3SKTG7GW/A5n/cMkdWvfspPlo=
+      - key: DB_CONNECTION
+        value: mysql
+      - key: DB_HOST
+        value: 127.0.0.1
+      - key: DB_PORT
+        value: 3306
+      - key: DB_DATABASE
+        value: probridge
+      - key: DB_USERNAME
+        value: probridge
+      - key: DB_PASSWORD
+        value: P@ssword1234

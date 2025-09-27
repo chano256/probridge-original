@@ -1,0 +1,27 @@
+<?php
+
+namespace Database\Factories;
+
+use Illuminate\Database\Eloquent\Factories\Factory;
+
+/**
+ * @extends \Illuminate\Database\Eloquent\Factories\Factory<\App\Models\Log>
+ */
+class LogFactory extends Factory
+{
+    /**
+     * Define the model's default state.
+     *
+     * @return array<string, mixed>
+     */
+    public function definition(): array
+    {
+        return [
+            'message' => $this->faker->paragraph(),
+            'level' => $this->faker->numberBetween(100, 599),
+            'level_name' => $this->faker->word(),
+            'unix_time' => 1732620508,
+            //
+        ];
+    }
+}

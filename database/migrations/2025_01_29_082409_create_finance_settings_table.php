@@ -1,0 +1,33 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    /**
+     * Run the migrations.
+     */
+    public function up(): void
+    {
+        Schema::create('finance_settings', function (Blueprint $table) {
+            $table->id();
+            $table->unsignedBigInteger("user_id")->unique();
+            $table->string("end_of_fiscal_year_month");
+            $table->integer("end_of_fiscal_year_day");
+            $table->string("start_of_fiscal_year_month");
+            $table->integer("start_of_fiscal_year_day");
+            $table->string("currency");
+            $table->timestamps();
+        });
+    }
+
+    /**
+     * Reverse the migrations.
+     */
+    public function down(): void
+    {
+        Schema::dropIfExists('finance_settings');
+    }
+};

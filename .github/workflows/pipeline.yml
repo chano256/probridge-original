@@ -1,0 +1,130 @@
+name: Probridge Pipeline
+
+on:
+  push:
+    branches:
+      - '*'
+  # pull_request:
+  #   branches:
+  #     - '*'
+
+jobs:
+  pipeline:
+    runs-on: ubuntu-latest
+
+    services:
+      postgres:
+          image: postgres:14
+          env:
+            POSTGRES_USER: root
+            POSTGRES_PASSWORD: probridge
+            POSTGRES_DB: probridge
+          ports:
+            - 5433:5432
+          options: >-
+            --health-cmd "pg_isready -U root -d probridge"
+            --health-interval 10s
+            --health-timeout 5s
+            --health-retries 3
+      # mysql:
+      #   image: mysql:8
+      #   env:
+      #     # MYSQL_ROOT_PASSWORD: ${{ secrets.DB_PASSWORD }}
+      #     MYSQL_ROOT_PASSWORD: probridge
+      #     MYSQL_DATABASE: probridge
+      #   options: >-
+      #     --health-cmd="mysqladmin ping --silent"
+      #     --health-interval=10s
+      #     --health-timeout=5s
+      #     --health-retries=3
+      #   ports:
+      #     - 3307:3306
+
+    steps:
+      # Checkout the code
+      - name: Checkout Code
+        uses: actions/checkout@v3
+
+      # Set up PHP
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          extensions: mbstring, bcmath, pdo_mysql
+          coverage: none
+
+      # Install dependencies
+      - name: Install Composer Dependencies
+        run: composer install --prefer-dist --no-progress --no-suggest
+
+      # Cache dependencies
+      - name: Cache Dependencies
+        uses: actions/cache@v3
+        with:
+          path: vendor
+          key: ${{ runner.os }}-composer-${{ hashFiles('**/composer.lock') }}
+          restore-keys: |
+            ${{ runner.os }}-composer-
+
+      # # Set environment file
+      # - name: Copy Environment File
+      #   run: |
+      #     cp .env.test .env
+      #     echo "DB_PASSWORD=${{ secrets.DB_PASSWORD }}" >> .env
+
+      # Set environment file
+      - name: Copy Environment File
+        run: cp .env.test .env
+
+      # Clear cache
+      - name: Clear Cache
+        run: |
+          php artisan optimize:clear
+          composer dump-autoload
+          php artisan route:clear
+
+      # # Generate Application Key
+      # - name: Generate Application Key
+      #   run: php artisan key:generate
+
+      # Static Code Analysis (PHPStan)
+      - name: Static Code Analysis
+        run: vendor/bin/phpstan analyse app config database routes tests --memory-limit=1G
+
+      # # Code Style Check (PHP CS Fixer)
+      # - name: Code Style Check
+      #   run: vendor/bin/php-cs-fixer fix --dry-run --verbose
+
+      # Run migrations
+      # - name: Run Migrations
+      #   env:
+      #     DB_CONNECTION: pgsql
+      #     DB_HOST: 127.0.0.1
+      #     DB_PORT: 5433
+      #     DB_DATABASE: probridge
+      #     DB_USERNAME: root
+      #     # DB_PASSWORD: ${{ secrets.DB_PASSWORD }}
+      #     DB_PASSWORD: probridge
+      #   #run: php artisan migrate --force
+
+      # # Run seeders
+      # - name: Run Seeders
+      #   env:
+      #     DB_CONNECTION: pgsql
+      #     DB_HOST: 127.0.0.1
+      #     DB_PORT: 5433
+      #     DB_DATABASE: probridge
+      #     DB_USERNAME: root
+      #     DB_PASSWORD: probridge
+        #run: php artisan db:seed
+
+      # # Run automated tests
+      # - name: Run Tests
+      #   env:
+      #     DB_CONNECTION: pgsql
+      #     DB_HOST: 127.0.0.1
+      #     DB_PORT: 5433
+      #     DB_DATABASE: probridge
+      #     DB_USERNAME: root
+      #     DB_PASSWORD: probridge
+      #   run: vendor/bin/phpunit --testdox

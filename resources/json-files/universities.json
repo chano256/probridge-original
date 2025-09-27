@@ -1,0 +1,560 @@
+[
+    {
+        "name":"Busitema University, Arapai Campus",
+        "institution_type":"Public",
+        "award_type":"Campuses",
+        "district":"Soroti"
+    },
+    {
+        "name":"Busitema University, Main Campus",
+        "institution_type":"Public",
+        "award_type":"University - Registered",
+        "district":"Busia"
+    },
+    {
+        "name":"Busitema University, Mbale Campus",
+        "institution_type":"Public",
+        "award_type":"Campuses",
+        "district":"Mbale"
+    },
+    {
+        "name":"Busitema University, Nagongera Campus",
+        "institution_type":"Public",
+        "award_type":"Campuses",
+        "district":"Tororo"
+    },
+    {
+        "name":"Busitema University, Namasagali Campus",
+        "institution_type":"Public",
+        "award_type":"Campuses",
+        "district":"Kamuli"
+    },
+    {
+        "name":"Busitema University, Pallisa Campus",
+        "institution_type":"Public",
+        "award_type":"Campuses",
+        "district":"Pallisa"
+    },
+    {
+        "name":"Gulu University",
+        "institution_type":"Public",
+        "award_type":"University - Registered",
+        "district":"Gulu"
+    },
+    {
+        "name":"Kabale University",
+        "institution_type":"Public",
+        "award_type":"University - Registered",
+        "district":"Kabale"
+    },
+    {
+        "name":"Kyambogo University",
+        "institution_type":"Public",
+        "award_type":"University - Registered",
+        "district":"Kampala"
+    },
+    {
+        "name":"Lira University",
+        "institution_type":"Public",
+        "award_type":"University - Registered",
+        "district":"Lira"
+    },
+    {
+        "name":"Makerere University",
+        "institution_type":"Public",
+        "award_type":"University - Registered",
+        "district":"Kampala"
+    },
+    {
+        "name":"Makerere University Business School",
+        "institution_type":"Public",
+        "award_type":"OTI \u2013 Registered",
+        "district":"Kampala"
+    },
+    {
+        "name":"Makerere University Business School, Arua Campus",
+        "institution_type":"Public",
+        "award_type":"Campuses",
+        "district":"Arua"
+    },
+    {
+        "name":"Makerere University Business School, Jinja Campus",
+        "institution_type":"Public",
+        "award_type":"Campuses",
+        "district":"Jinja"
+    },
+    {
+        "name":"Makerere University Business School, Mbarara",
+        "institution_type":"Public",
+        "award_type":"Campuses",
+        "district":"Mbarara"
+    },
+    {
+        "name":"Makerere University College of Agriculture and Environmental Sciences",
+        "institution_type":"Public",
+        "award_type":"Constituent College",
+        "district":"Kampala"
+    },
+    {
+        "name":"Makerere University College of Business and Management Science",
+        "institution_type":"Public",
+        "award_type":"Constituent College",
+        "district":"Kampala"
+    },
+    {
+        "name":"Makerere University College of Computing and Information Science",
+        "institution_type":"Public",
+        "award_type":"Constituent College",
+        "district":"Kampala"
+    },
+    {
+        "name":"Makerere University College of Engineering, Design, Art and Technology",
+        "institution_type":"Public",
+        "award_type":"Constituent College",
+        "district":"Kampala"
+    },
+    {
+        "name":"Makerere University College of Health Sciences",
+        "institution_type":"Public",
+        "award_type":"Constituent College",
+        "district":"Kampala"
+    },
+    {
+        "name":"Makerere University College of Humanities and Social Sciences",
+        "institution_type":"Public",
+        "award_type":"Constituent College",
+        "district":"Kampala"
+    },
+    {
+        "name":"Makerere University College of Natural Sciences",
+        "institution_type":"Public",
+        "award_type":"Constituent College",
+        "district":"Kampala"
+    },
+    {
+        "name":"Makerere University College of Veterinary Medicine, Animal Resources and Bio security",
+        "institution_type":"Public",
+        "award_type":"Constituent College",
+        "district":"Kampala"
+    },
+    {
+        "name":"Makerere University, Jinja Campus",
+        "institution_type":"Public",
+        "award_type":"Campuses",
+        "district":"Jinja"
+    },
+    {
+        "name":"Mbarara University of Science and Technology",
+        "institution_type":"Public",
+        "award_type":"University - Registered",
+        "district":"Mbarara"
+    },
+    {
+        "name":"Mountains of the Moon University",
+        "institution_type":"Public",
+        "award_type":"University - Registered",
+        "district":"Kabarole"
+    },
+    {
+        "name":"Muni University",
+        "institution_type":"Public",
+        "award_type":"University - Registered",
+        "district":"Arua"
+    },
+    {
+        "name":"Soroti University",
+        "institution_type":"Public",
+        "award_type":"University - Registered",
+        "district":"Soroti"
+    },
+    {
+        "name":"African Bible University",
+        "institution_type":"Private",
+        "award_type":"Chartered University",
+        "district":"Wakiso"
+    },
+    {
+        "name":"African Rural University",
+        "institution_type":"Private",
+        "award_type":"Provisional award_type to Operate as University",
+        "district":"Kibaale"
+    },
+    {
+        "name":"All Saints University, Lango",
+        "institution_type":"Private",
+        "award_type":"Provisional award_type to Operate as University",
+        "district":"Lira"
+    },
+    {
+        "name":"Ankole Western University",
+        "institution_type":"Private",
+        "award_type":"Provisional award_type to Operate as University",
+        "district":"Sheema"
+    },
+    {
+        "name":"Apex International University (AIU)",
+        "institution_type":"Private",
+        "award_type":"Provisional award_type to Operate as University",
+        "district":"Wakiso"
+    },
+    {
+        "name":"Avance International University",
+        "institution_type":"Private",
+        "award_type":"Provisional award_type to Operate as University",
+        "district":"Kampala"
+    },
+    {
+        "name":"Bishop Barham University College (Constituent College of UCU)",
+        "institution_type":"Private",
+        "award_type":"Constituent College",
+        "district":"Kabale"
+    },
+    {
+        "name":"Bishop Stuart University",
+        "institution_type":"Private",
+        "award_type":"Chartered University",
+        "district":"Mbarara"
+    },
+    {
+        "name":"Bugema University",
+        "institution_type":"Private",
+        "award_type":"Chartered University",
+        "district":"Luwero"
+    },
+    {
+        "name":"Cavendish University",
+        "institution_type":"Private",
+        "award_type":"Provisional award_type to Operate as University",
+        "district":"Kampala"
+    },
+    {
+        "name":"Cavendish University, Bukoto Campus",
+        "institution_type":"Private",
+        "award_type":"Campuses",
+        "district":"Kampala"
+    },
+    {
+        "name":"Clarke International University",
+        "institution_type":"Private",
+        "award_type":"Provisional award_type to Operate as University",
+        "district":"Kampala"
+    },
+    {
+        "name":"Ebenezer University Lira (EUL)",
+        "institution_type":"Private",
+        "award_type":"Provisional award_type to Operate as University",
+        "district":"Lira"
+    },
+    {
+        "name":"Equator University of Science and Technology (EQUSaT)",
+        "institution_type":"Private",
+        "award_type":"Provisional award_type to Operate as University",
+        "district":"Masaka"
+    },
+    {
+        "name":"Ernest Cook University (ECU)",
+        "institution_type":"Private",
+        "award_type":"Provisional award_type to Operate as University",
+        "district":"Kampala"
+    },
+    {
+        "name":"Fins Medical University (FMU)",
+        "institution_type":"Private",
+        "award_type":"Provisional award_type to Operate as University",
+        "district":"Kabarole"
+    },
+    {
+        "name":"Great Lakes Regional University",
+        "institution_type":"Private",
+        "award_type":"Provisional award_type to Operate as University",
+        "district":"Kanungu"
+    },
+    {
+        "name":"Ibanda University",
+        "institution_type":"Private",
+        "award_type":"Provisional award_type to Operate as University",
+        "district":"Ibanda"
+    },
+    {
+        "name":"International University of East Africa",
+        "institution_type":"Private",
+        "award_type":"Chartered University",
+        "district":"Kampala"
+    },
+    {
+        "name":"Islamic Call University College",
+        "institution_type":"Private",
+        "award_type":"Provisional award_type to Operate as University",
+        "district":"Kampala"
+    },
+    {
+        "name":"Islamic University in Uganda",
+        "institution_type":"Private",
+        "award_type":"University - Registered",
+        "district":"Mbale"
+    },
+    {
+        "name":"Islamic University in Uganda, Arua Campus",
+        "institution_type":"Private",
+        "award_type":"Campuses",
+        "district":"Arua"
+    },
+    {
+        "name":"Islamic University in Uganda, Female Campus",
+        "institution_type":"Private",
+        "award_type":"Campuses",
+        "district":"Kampala"
+    },
+    {
+        "name":"Islamic University in Uganda, Kampala Campus",
+        "institution_type":"Private",
+        "award_type":"Campuses",
+        "district":"Kampala"
+    },
+    {
+        "name":"Kampala International University",
+        "institution_type":"Private",
+        "award_type":"Chartered University",
+        "district":"Kampala"
+    },
+    {
+        "name":"Kampala International University, Ishaka Campus",
+        "institution_type":"Private",
+        "award_type":"Campuses",
+        "district":"Bushenyi"
+    },
+    {
+        "name":"Kampala University",
+        "institution_type":"Private",
+        "award_type":"Chartered University",
+        "district":"Kampala"
+    },
+    {
+        "name":"Kampala University, Luweero Campus",
+        "institution_type":"Private",
+        "award_type":"Campuses",
+        "district":"Luwero"
+    },
+    {
+        "name":"Kampala University, Mutundwe Campus",
+        "institution_type":"Private",
+        "award_type":"Campuses",
+        "district":"Kampala"
+    },
+    {
+        "name":"King Ceasar University (Formerly St. Augustine International University)",
+        "institution_type":"Private",
+        "award_type":"Provisional award_type to Operate as University",
+        "district":"Kampala"
+    },
+    {
+        "name":"Kumi University",
+        "institution_type":"Private",
+        "award_type":"Provisional award_type to Operate as University",
+        "district":"Kumi"
+    },
+    {
+        "name":"Limkokwing University of Creative Technology",
+        "institution_type":"Private",
+        "award_type":"Provisional award_type to Operate as University",
+        "district":"Mukono"
+    },
+    {
+        "name":"Livingstone International University",
+        "institution_type":"Private",
+        "award_type":"Provisional award_type to Operate as University",
+        "district":"Mbale"
+    },
+    {
+        "name":"Metropolitan International University (MIU)",
+        "institution_type":"Private",
+        "award_type":"Provisional award_type to Operate as University",
+        "district":"Kisoro"
+    },
+    {
+        "name":"Metropolitan International University, Campus Mbarara",
+        "institution_type":"Private",
+        "award_type":"Campuses",
+        "district":"Mbarara"
+    },
+    {
+        "name":"Metropolitan International University, Kampala Campus",
+        "institution_type":"Private",
+        "award_type":"Campuses",
+        "district":"Kampala"
+    },
+    {
+        "name":"Muteesa I Royal University",
+        "institution_type":"Private",
+        "award_type":"Chartered University",
+        "district":"Masaka"
+    },
+    {
+        "name":"Muteesa 1 Royal University, Kampala Campus Kakeeka",
+        "institution_type":"Private",
+        "award_type":"Campuses",
+        "district":"Kampala"
+    },
+    {
+        "name":"Ndejje University",
+        "institution_type":"Private",
+        "award_type":"Chartered University",
+        "district":"Luwero"
+    },
+    {
+        "name":"Nkumba University",
+        "institution_type":"Private",
+        "award_type":"Chartered University",
+        "district":"Wakiso"
+    },
+    {
+        "name":"Nkumba University, Kampala Campus",
+        "institution_type":"Private",
+        "award_type":"Campuses",
+        "district":"Kampala"
+    },
+    {
+        "name":"Nile University (NiU)",
+        "institution_type":"Private",
+        "award_type":"Provisional award_type to Operate as University",
+        "district":"Arua"
+    },
+    {
+        "name":"Rwenzori International University",
+        "institution_type":"Private",
+        "award_type":"Provisional award_type to Operate as University",
+        "district":"Kasese"
+    },
+    {
+        "name":"Seeta University",
+        "institution_type":"Private",
+        "award_type":"Provisional award_type to Operate as University",
+        "district":"Mukono"
+    },
+    {
+        "name":"St. Ignatius University, Kabale",
+        "institution_type":"Private",
+        "award_type":"Provisional award_type to Operate as University",
+        "district":"Kabale"
+    },
+    {
+        "name":"St. Lawrence University",
+        "institution_type":"Private",
+        "award_type":"Provisional award_type to Operate as University",
+        "district":"Kampala"
+    },
+    {
+        "name":"St. Peters University",
+        "institution_type":"Private",
+        "award_type":"Provisional award_type to Operate as University",
+        "district":"Luwero"
+    },
+    {
+        "name":"Team University",
+        "institution_type":"Private",
+        "award_type":"Provisional award_type to Operate as University",
+        "district":"Kampala"
+    },
+    {
+        "name":"Uganda Christian University",
+        "institution_type":"Private",
+        "award_type":"Chartered University",
+        "district":"Mukono"
+    },
+    {
+        "name":"Uganda Christian University, Arua Campus",
+        "institution_type":"Private",
+        "award_type":"Campuses",
+        "district":"Arua"
+    },
+    {
+        "name":"Uganda Christian University, Kampala Campus",
+        "institution_type":"Private",
+        "award_type":"Campuses",
+        "district":"Kampala"
+    },
+    {
+        "name":"Uganda Christian University, Kagando University College",
+        "institution_type":"Private",
+        "award_type":"Campuses",
+        "district":"Kasese"
+    },
+    {
+        "name":"Uganda Christian University, Mbale Campus",
+        "institution_type":"Private",
+        "award_type":"Campuses",
+        "district":"Mbale"
+    },
+    {
+        "name":"Uganda Martyrs University",
+        "institution_type":"Private",
+        "award_type":"Chartered University",
+        "district":"Mpigi"
+    },
+    {
+        "name":"Uganda Martyrs University, Fort Portal Campus",
+        "institution_type":"Private",
+        "award_type":"Campuses",
+        "district":"Kabarole"
+    },
+    {
+        "name":"Uganda Martyrs University, Kabale Campus",
+        "institution_type":"Private",
+        "award_type":"Campuses",
+        "district":"Kabale"
+    },
+    {
+        "name":"Uganda Martyrs University, Masaka Campus",
+        "institution_type":"Private",
+        "award_type":"Campuses",
+        "district":"Masaka"
+    },
+    {
+        "name":"Uganda Martyrs University, Mbale Campus",
+        "institution_type":"Private",
+        "award_type":"Campuses",
+        "district":"Mbale"
+    },
+    {
+        "name":"Uganda Martyrs University, Ngetta Campus",
+        "institution_type":"Private",
+        "award_type":"Campuses",
+        "district":"Lira"
+    },
+    {
+        "name":"Uganda Pentecostal University",
+        "institution_type":"Private",
+        "award_type":"Provisional award_type to Operate as University",
+        "district":"Kabarole"
+    },
+    {
+        "name":"University of Kisubi",
+        "institution_type":"Private",
+        "award_type":"Chartered University",
+        "district":"Wakiso"
+    },
+    {
+        "name":"University of Saint Joseph Mbarara (USJM)",
+        "institution_type":"Private",
+        "award_type":"Provisional award_type to Operate as University",
+        "district":"Mbarara"
+    },
+    {
+        "name":"University of the Sacred Heart, Gulu",
+        "institution_type":"Private",
+        "award_type":"Provisional award_type to Operate as University",
+        "district":"Gulu"
+    },
+    {
+        "name":"Valley University of Science & Technology",
+        "institution_type":"Private",
+        "award_type":"Chartered University",
+        "district":"Bushenyi"
+    },
+    {
+        "name":"Victoria University",
+        "institution_type":"Private",
+        "award_type":"Chartered University",
+        "district":"Kampala"
+    }
+]

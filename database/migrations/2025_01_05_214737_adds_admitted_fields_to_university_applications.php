@@ -1,0 +1,32 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    /**
+     * Run the migrations.
+     */
+    public function up(): void
+    {
+        Schema::table('university_applications', function (Blueprint $table) {
+            $table->unsignedBigInteger('admitted_by')->nullable();
+            $table->foreign('admitted_by')->references('id')->on('users')->noActionOnDelete();
+
+            $table->timestamp('admitted_at')->nullable();            
+        });
+    }
+
+    /**
+     * Reverse the migrations.
+     */
+    public function down(): void
+    {
+        Schema::table('university_applications', function (Blueprint $table) {
+            $table->dropForeign(['admitted_by']);
+            $table->dropColumn(['admitted_by', 'admitted_at']);
+        });
+    }
+};

@@ -1,0 +1,26 @@
+<?php
+
+namespace Database\Factories;
+
+use Illuminate\Database\Eloquent\Factories\Factory;
+
+/**
+ * @extends \Illuminate\Database\Eloquent\Factories\Factory<\App\Models\SystemSetting>
+ */
+class SystemSettingFactory extends Factory
+{
+    /**
+     * Define the model's default state.
+     *
+     * @return array<string, mixed>
+     */
+    public function definition(): array
+    {
+        return [
+            'email' => "info@probridge.online",
+            'phone_number' => "+256 770 836 807",
+            'display_name' => "ProBridge",
+            'whatsapp_number' => "+256 770 836 807" 
+        ];
+    }
+}
